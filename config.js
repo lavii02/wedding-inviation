@@ -48,7 +48,7 @@ window.SITE = {
     },
     {
       theme:    'sangeet',
-      name:     'Sangeet Night',
+      name:     'Engagement & Sangeet Night',
       sub:      'A Night of Music & Dance',
       date:     '19th January 2027',
       time:     '7:30 PM Onwards',
